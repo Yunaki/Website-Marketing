@@ -3,7 +3,6 @@ import { Hero } from "@/components/Hero";
 import { CaseHub } from "@/components/CaseHub";
 import { CaseWeekChart } from "@/components/CaseWeekChart";
 import { Reveal } from "@/components/Reveal";
-import { Testimonials } from "@/components/Testimonials";
 import { YunakiDesk } from "@/components/desk/YunakiDesk";
 
 const TICKER = [
@@ -116,10 +115,35 @@ export default function Home() {
 
       <section className="sec-pad" id="proof">
         <Reveal>
-          <div className="seclabel">from the pilot</div>
-          <h2>The people running it.</h2>
+          <div className="seclabel">proof</div>
+          <h2>Case files, not testimonials.</h2>
+          <div className="prose">
+            <p>Yunaki is pre-launch. No invented clients. Every number is public and sourced.</p>
+          </div>
         </Reveal>
-        <Testimonials />
+        <div className="cf-grid">
+          <a className="cf-card" href="/case-files.html#cf-01">
+            <span className="cf-id">CF-01 · IMMIGRATION</span>
+            <h3>The $8,000 letter</h3>
+            <p>One RFE burns 10 to 15 attorney hours and adds months of delay. Miss the deadline and the case is denied.</p>
+            <span className="cf-go">Read case file →</span>
+          </a>
+          <a className="cf-card" href="/case-files.html#cf-03">
+            <span className="cf-id">CF-03 · DISABILITY</span>
+            <h3>The 64% wall</h3>
+            <p>Two million SSDI claims a year. 64% denied at first pass. 65% of those denials were preventable.</p>
+            <span className="cf-go">Read case file →</span>
+          </a>
+          <a className="cf-card" href="/case-files.html#cf-04">
+            <span className="cf-id">CF-04 · BANKRUPTCY</span>
+            <h3>Dismissed on arithmetic</h3>
+            <p>48% of Chapter 13 cases are thrown out. Means-test math and mismatched schedules do most of the damage.</p>
+            <span className="cf-go">Read case file →</span>
+          </a>
+        </div>
+        <div className="after-fig-cta">
+          <a className="btn" href="/case-files.html">All five case files →</a>
+        </div>
       </section>
 
       <section className="cta-band" id="pilot">
